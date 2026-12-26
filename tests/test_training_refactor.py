@@ -13,6 +13,8 @@ import pytest
 from brax import envs
 from brax.io import model
 from brax.training import types
+from orbax import checkpoint as ocp
+
 from jaxgcrl.agents import CRL, PPO, SAC, TD3
 from jaxgcrl.agents.crl.crl import load_params as load_crl_params
 from jaxgcrl.agents.sac.sac import Transition as OffPolicyTransition
@@ -20,7 +22,6 @@ from jaxgcrl.envs.wrappers import TrajectoryIdWrapper
 from jaxgcrl.train import train
 from jaxgcrl.utils.config import RunConfig
 from jaxgcrl.utils.env import create_env
-from orbax import checkpoint as ocp
 
 
 def _tree_equal(a, b):

@@ -6,6 +6,7 @@ import pprint
 import tyro
 import wandb
 from brax.io import model
+
 from jaxgcrl.train import train
 from jaxgcrl.utils.config import Config
 from jaxgcrl.utils.env import MetricsRecorder, create_env
